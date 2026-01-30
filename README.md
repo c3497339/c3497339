@@ -1,4 +1,5 @@
 ## Hi there 👋
+I am currently working on how to be an effective hooman who can use fancy typing machines to get a degree. Join me on my journey!
 
 <!--
 **c3497339/c3497339** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
